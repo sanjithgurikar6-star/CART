@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IP Law CartoBlog</title>
+  <meta name="description" content="A cartoon‑themed intellectual property law blog with quick links to SCC Online, Delhi HC IP Division, and the Indian Patent Office."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&family=Bangers&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Bangers','cursive'],
+            body: ['Nunito','ui-sans-serif','system-ui']
+          },
+          colors: {
+            brand: {
+              50: '#fff1f2', 100:'#ffe4e6', 200:'#fecdd3', 300:'#fda4af',
+              400:'#fb7185', 500:'#f43f5e', 600:'#e11d48', 700:'#be123c',
+              800:'#9f1239', 900:'#881337'
+            }
+          },
+          boxShadow: {
+            pop: '0 10px 0 0 rgb(190 18 60)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .comic-outline{ text-shadow: 2px 2px 0 #000; }
+    .blob { filter: drop-shadow(0 6px 0 #be123c); }
+    .dot { background-image: radial-gradient(#ffccd5 2px, transparent 2px); background-size: 10px 10px; }
+    .sketch { box-shadow: 6px 6px 0 #000; }
+  </style>
+  <!-- Open Graph -->
+  <meta property="og:title" content="IP Law CartoBlog" />
+  <meta property="og:description" content="Cartoon‑themed IP law updates, notes, and links to SCC Online, Delhi HC IP Division, and Indian Patent Office." />
+  <meta property="og:type" content="website" />
+  
+  <!-- JSON-LD (basic blog schema) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Blog",
+    "name":"IP Law CartoBlog",
+    "about":"Intellectual Property law updates and commentary",
+    "inLanguage":"en-GB"
+  }
+  </script>
+</head>
+<body class="bg-white text-gray-900 font-body">
+  <!-- Top Bar -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-white/80 border-b">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center gap-3">
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg border hover:bg-brand-50" aria-label="Toggle menu">☰</button>
+      <a href="#" class="flex items-center gap-3">
+        <div class="relative">
+          <!-- Cartoon logo: a smiling lightbulb holding a gavel -->
+          <svg width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="blob">
+            <circle cx="50" cy="50" r="46" fill="#fda4af" stroke="#000" stroke-width="6"/>
+            <ellipse cx="50" cy="50" rx="24" ry="30" fill="#fff" stroke="#000" stroke-width="5"/>
+            <circle cx="43" cy="47" r="4" fill="#000"/>
+            <circle cx="57" cy="47" r="4" fill="#000"/>
+            <path d="M40 60 Q50 68 60 60" stroke="#000" stroke-width="5" fill="none"/>
+            <rect x="63" y="22" width="24" height="10" rx="4" fill="#ef4444" stroke="#000" stroke-width="4" transform="rotate(30 63 22)"/>
+            <rect x="80" y="26" width="8" height="28" rx="3" fill="#ef4444" stroke="#000" stroke-width="4" transform="rotate(30 80 26)"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="font-display text-2xl leading-6 tracking-wider text-brand-700">IP LAW CARTOBLOG</h1>
+          <p class="text-xs -mt-1 text-gray-600">Cartoon‑themed updates & analysis</p>
+        </div>
+      </a>
+      <div class="ml-auto flex items-center gap-2">
+        <div class="hidden md:flex items-center gap-2">
+          <input id="search" placeholder="Search posts…" class="w-64 px-3 py-2 rounded-xl border focus:outline-none focus:ring-2 focus:ring-brand-400"/>
+          <select id="tagFilter" class="px-3 py-2 rounded-xl border focus:outline-none focus:ring-2 focus:ring-brand-400">
+            <option value="">All tags</option>
+          </select>
+        </div>
+        <button id="themeBtn" class="p-2 rounded-xl border hover:bg-brand-50" aria-label="Toggle theme">🌗</button>
+        <button id="rssBtn" class="p-2 rounded-xl border hover:bg-brand-50" aria-label="Import feed">🪄</button>
+        <a href="#new" class="hidden md:inline-block px-3 py-2 rounded-xl bg-brand-600 text-white hover:bg-brand-700 shadow-pop">New Post</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Layout -->
+  <main class="max-w-6xl mx-auto px-4 py-6 grid md:grid-cols-12 gap-6">
+    <!-- Sidebar -->
+    <aside id="sidebar" class="md:col-span-3 space-y-6">
+      <section class="p-4 border rounded-2xl sketch bg-white">
+        <h2 class="font-display text-xl text-brand-800">Extensions</h2>
+        <p class="text-sm text-gray-600 mb-3">Quick links to authoritative sources.</p>
+        <nav class="grid gap-2">
+          <a class="px-3 py-2 rounded-xl border hover:bg-brand-50" target="_blank" rel="noopener" href="https://www.scconline.com/">SCC Online</a>
+          <a class="px-3 py-2 rounded-xl border hover:bg-brand-50" target="_blank" rel="noopener" href="https://delhihighcourt.nic.in/">Delhi High Court (IPD)</a>
+          <a class="px-3 py-2 rounded-xl border hover:bg-brand-50" target="_blank" rel="noopener" href="https://ipindia.gov.in/">Indian Patent Office</a>
+        </nav>
+        <p class="text-xs text-gray-500 mt-3">Tip: Use the wand button to import public RSS/Atom feeds (if CORS allows). For blocked sources, use a serverless proxy.</p>
+      </section>
+
+      <section class="p-4 border rounded-2xl sketch bg-white">
+        <h3 class="font-display text-lg text-brand-800">Categories</h3>
+        <div id="categories" class="mt-2 flex flex-wrap gap-2"></div>
+      </section>
+
+      <section class="p-4 border rounded-2xl sketch bg-white">
+        <h3 class="font-display text-lg text-brand-800">About</h3>
+        <p class="text-sm">Fact‑based IP law notes, cases, and commentary. Cartoon styling, serious substance.</p>
+      </section>
+    </aside>
+
+    <!-- Content -->
+    <section class="md:col-span-9 space-y-6">
+      <!-- Hero -->
+      <div class="relative overflow-hidden rounded-3xl border sketch bg-gradient-to-br from-brand-100 to-white">
+        <div class="absolute -right-6 -top-6 w-44 h-44 bg-brand-300 rounded-full opacity-40 blur-2xl"></div>
+        <div class="absolute left-6 -bottom-6 w-32 h-32 bg-brand-200 rounded-full opacity-60 blur-xl"></div>
+        <div class="p-8 md:p-12 flex items-center gap-6">
+          <div class="max-w-2xl">
+            <h2 class="font-display text-4xl md:text-5xl text-brand-900 comic-outline text-white">Ideas worth protecting!</h2>
+            <p class="mt-3 text-gray-800 max-w-xl">Stay updated on patents, trademarks, copyright, and designs—with friendly visuals and concise case notes.</p>
+            <div class="mt-5 flex gap-3">
+              <a href="#" class="px-4 py-2 rounded-2xl bg-brand-700 text-white hover:bg-brand-800 shadow-pop">Read latest</a>
+              <a href="#howto" class="px-4 py-2 rounded-2xl border hover:bg-brand-50">How to post</a>
+            </div>
+          </div>
+          <!-- Cartoon panel -->
+          <div class="hidden md:block">
+            <svg width="220" height="180" viewBox="0 0 220 180" fill="none" xmlns="http://www.w3.org/2000/svg" class="dot rounded-3xl border">
+              <rect x="8" y="8" width="204" height="164" rx="16" fill="#fee2e2" stroke="#000" stroke-width="4"/>
+              <path d="M45 120 C60 90 95 80 120 90 C160 105 185 90 200 70" stroke="#000" stroke-width="4" fill="none"/>
+              <circle cx="70" cy="70" r="18" fill="#fff" stroke="#000" stroke-width="4"/>
+              <circle cx="110" cy="55" r="14" fill="#fff" stroke="#000" stroke-width="4"/>
+              <circle cx="150" cy="80" r="16" fill="#fff" stroke="#000" stroke-width="4"/>
+              <text x="24" y="150" font-family="Bangers" font-size="22" fill="#be123c">Ka‑POW! ™ © ®</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Posts -->
+      <div id="posts" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <!-- How to -->
+      <div id="howto" class="p-6 border rounded-3xl bg-white sketch">
+        <h3 class="font-display text-2xl text-brand-900">How to add content</h3>
+        <ol class="list-decimal pl-6 mt-2 space-y-1 text-sm">
+          <li>Click the 🪄 wand to import a public RSS/Atom feed (CORS permitting).</li>
+          <li>Or use <code>New Post</code> to manually add notes, links, and case citations.</li>
+          <li>Quick‑open authoritative sources from the Extensions panel.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- New Post Modal -->
+  <dialog id="newPost" class="rounded-2xl p-0 w-full max-w-2xl">
+    <form method="dialog" class="p-6 space-y-4 bg-white border rounded-2xl">
+      <div class="flex items-center justify-between">
+        <h4 class="font-display text-xl text-brand-800">New Post</h4>
+        <button class="px-2 py-1 rounded-lg border">✕</button>
+      </div>
+      <input id="npTitle" class="w-full px-3 py-2 rounded-xl border" placeholder="Title (e.g., Delhi HC on SEP Injunctions)"/>
+      <input id="npTags" class="w-full px-3 py-2 rounded-xl border" placeholder="Tags (comma‑separated)"/>
+      <textarea id="npBody" rows="6" class="w-full px-3 py-2 rounded-xl border" placeholder="Summary, facts, ratio, citations (Bluebook)."></textarea>
+      <div class="flex items-center gap-2">
+        <input id="npLink" class="flex-1 px-3 py-2 rounded-xl border" placeholder="Source link (optional)"/>
+        <button id="npSave" class="px-4 py-2 rounded-xl bg-brand-600 text-white hover:bg-brand-700 shadow-pop" type="button">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- RSS Import Modal -->
+  <dialog id="rssModal" class="rounded-2xl p-0 w-full max-w-xl">
+    <form method="dialog" class="p-6 space-y-4 bg-white border rounded-2xl">
+      <div class="flex items-center justify-between">
+        <h4 class="font-display text-xl text-brand-800">Import Feed</h4>
+        <button class="px-2 py-1 rounded-lg border">✕</button>
+      </div>
+      <p class="text-sm text-gray-600">Paste a public RSS/Atom/JSON feed URL. Some sources may block cross‑origin requests—use a proxy if needed.</p>
+      <input id="feedUrl" class="w-full px-3 py-2 rounded-xl border" placeholder="https://example.com/feed.xml"/>
+      <div class="flex items-center gap-2 justify-end">
+        <button class="px-3 py-2 rounded-xl border">Cancel</button>
+        <button id="importFeed" type="button" class="px-3 py-2 rounded-xl bg-brand-600 text-white hover:bg-brand-700">Import</button>
+      </div>
+      <p class="text-xs text-gray-500">Handy sources: SCC Online blog/feed, Delhi HC updates, IP India notices (if feeds available).</p>
+    </form>
+  </dialog>
+
+  <footer class="border-t py-10">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-6 items-center">
+      <div>
+        <p class="font-display text-xl text-brand-800">Made for IP nerds 🧠⚖️</p>
+        <p class="text-sm text-gray-600">© <span id="year"></span> IP Law CartoBlog. Fact‑based updates. All views personal.</p>
+      </div>
+      <form class="flex gap-2 justify-end">
+        <input class="px-3 py-2 rounded-xl border w-64" placeholder="Email for updates" type="email" />
+        <button class="px-4 py-2 rounded-xl bg-brand-700 text-white hover:bg-brand-800">Subscribe</button>
+      </form>
+    </div>
+  </footer>
+
+  <script>
+    // --- State ---
+    const state = {
+      posts: JSON.parse(localStorage.getItem('ipcb_posts')||'[]'),
+      theme: localStorage.getItem('ipcb_theme')||'light',
+    };
+
+    // Demo content if empty
+    if(state.posts.length === 0){
+      state.posts = [
+        {id: crypto.randomUUID(), title:'Parody or Infringement? Cartoon Guides to §52(1)(a)', body:'A quick explainer on fair dealing for criticism or review with examples from comic strips. Include Bluebook citation to leading cases.', tags:['Copyright','Fair dealing','India'], link:'#', date:Date.now()-86400000*2},
+        {id: crypto.randomUUID(), title:'Delhi HC IPD: Interim Injunctions in SEP Disputes', body:'Key takeaways on balance of convenience and royalty setting in standard‑essential patents.', tags:['Patents','Litigation','Delhi HC'], link:'#', date:Date.now()-86400000*5},
+        {id: crypto.randomUUID(), title:'Trademark Dilution: When Ka‑POW! Meets ™', body:'Blurring vs tarnishment with superhero‑style examples; add citations.', tags:['Trademark','Dilution'], link:'#', date:Date.now()-86400000*8},
+      ];
+      localStorage.setItem('ipcb_posts', JSON.stringify(state.posts));
+    }
+
+    const el = {
+      posts: document.getElementById('posts'),
+      search: document.getElementById('search'),
+      tagFilter: document.getElementById('tagFilter'),
+      categories: document.getElementById('categories'),
+      themeBtn: document.getElementById('themeBtn'),
+      rssBtn: document.getElementById('rssBtn'),
+      newPost: document.getElementById('newPost'),
+      npTitle: document.getElementById('npTitle'),
+      npTags: document.getElementById('npTags'),
+      npBody: document.getElementById('npBody'),
+      npLink: document.getElementById('npLink'),
+      npSave: document.getElementById('npSave'),
+      rssModal: document.getElementById('rssModal'),
+      feedUrl: document.getElementById('feedUrl'),
+      importFeed: document.getElementById('importFeed')
+    };
+
+    // Render helpers
+    function formatDate(ts){
+      return new Date(ts).toLocaleDateString(undefined,{ year:'numeric', month:'short', day:'numeric' });
+    }
+
+    function renderTags(){
+      const all = new Set(state.posts.flatMap(p=>p.tags||[]));
+      el.tagFilter.innerHTML = '<option value="">All tags</option>' + Array.from(all).sort().map(t=>`<option value="${t}">${t}</option>`).join('');
+      // Category chips
+      el.categories.innerHTML = Array.from(all).sort().map(t=>`<button data-tag="${t}" class="px-3 py-1 rounded-full border hover:bg-brand-50 text-sm">#${t}</button>`).join('');
+      el.categories.querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>{ el.tagFilter.value = btn.dataset.tag; renderPosts(); }));
+    }
+
+    function renderPosts(){
+      const q = (el.search?.value||'').toLowerCase();
+      const t = el.tagFilter?.value||'';
+      let items = state.posts.slice().sort((a,b)=>b.date-a.date);
+      if(q) items = items.filter(p=> p.title.toLowerCase().includes(q) || p.body.toLowerCase().includes(q));
+      if(t) items = items.filter(p=> (p.tags||[]).includes(t));
+      el.posts.innerHTML = items.map(p=>`\
+        <article class=\"group border rounded-3xl bg-white overflow-hidden sketch flex flex-col\">\
+          <div class=\"relative h-32 bg-brand-200\">\
+            <svg viewBox=\"0 0 320 120\" class=\"absolute inset-0 w-full h-full\">\
+              <rect x=\"6\" y=\"6\" width=\"308\" height=\"108\" rx=\"16\" fill=\"#fecdd3\" stroke=\"#000\" stroke-width=\"5\"/>\
+              <text x=\"18\" y=\"84\" font-family=\"Bangers\" font-size=\"44\" fill=\"#be123c\">READ!</text>\
+            </svg>\
+          </div>\
+          <div class=\"p-4 flex-1 flex flex-col\">\
+            <h4 class=\"font-display text-2xl text-brand-900\">${p.title}</h4>\
+            <p class=\"text-xs text-gray-600\">${formatDate(p.date)}</p>\
+            <p class=\"mt-2 text-sm line-clamp-3\">${p.body}</p>\
+            <div class=\"mt-3 flex flex-wrap gap-1\">${(p.tags||[]).map(t=>`<span class=\"px-2 py-0.5 rounded-full bg-brand-100 text-brand-800 text-xs border\">#${t}</span>`).join('')}</div>\
+            ${p.link?`<a class=\"mt-3 inline-flex items-center gap-1 text-brand-700 underline\" href=\"${p.link}\" target=\"_blank\" rel=\"noopener\">Source ↗</a>`:''}\
+            <div class=\"mt-auto pt-3 flex gap-2\">\
+              <button data-id=\"${p.id}\" class=\"readMore px-3 py-2 rounded-xl border hover:bg-brand-50\">Open</button>\
+              <button data-id=\"${p.id}\" class=\"delPost px-3 py-2 rounded-xl border text-red-700 hover:bg-red-50\">Delete</button>\
+            </div>\
+          </div>\
+        </article>`).join('');
+      // Attach handlers
+      el.posts.querySelectorAll('.readMore').forEach(b=>b.addEventListener('click',()=>openPost(b.dataset.id)));
+      el.posts.querySelectorAll('.delPost').forEach(b=>b.addEventListener('click',()=>delPost(b.dataset.id)));
+    }
+
+    function openPost(id){
+      const p = state.posts.find(x=>x.id===id);
+      if(!p) return;
+      const d = document.createElement('dialog');
+      d.className = 'rounded-2xl p-0 w-full max-w-3xl';
+      d.innerHTML = `\
+        <form method=dialog class=\"p-6 space-y-3 bg-white border rounded-2xl\">\
+          <div class=\"flex items-center justify-between\">\
+            <h4 class=\"font-display text-2xl text-brand-800\">${p.title}</h4>\
+            <button class=\"px-2 py-1 rounded-lg border\">✕</button>\
+          </div>\
+          <p class=\"text-xs text-gray-600\">${formatDate(p.date)}</p>\
+          <div class=\"prose\">${p.body.replace(/\n/g,'<br/>')}</div>\
+          ${(p.tags||[]).length?`<div class=\"flex flex-wrap gap-1\">${p.tags.map(t=>`<span class=\"px-2 py-0.5 rounded-full bg-brand-100 text-brand-800 text-xs border\">#${t}</span>`).join('')}</div>`:''}\
+          ${p.link?`<a class=\"inline-flex items-center gap-1 text-brand-700 underline\" href=\"${p.link}\" target=\"_blank\" rel=\"noopener\">Source ↗</a>`:''}\
+        </form>`;
+      document.body.appendChild(d); d.showModal(); d.addEventListener('close',()=>d.remove());
+    }
+
+    function delPost(id){
+      if(!confirm('Delete this post?')) return;
+      state.posts = state.posts.filter(x=>x.id!==id);
+      localStorage.setItem('ipcb_posts', JSON.stringify(state.posts));
+      renderTags(); renderPosts();
+    }
+
+    // Theme toggle
+    function applyTheme(){
+      if(state.theme==='dark'){
+        document.documentElement.classList.add('dark');
+        document.body.classList.add('bg-gray-950','text-gray-100');
+      } else {
+        document.documentElement.classList.remove('dark');
+        document.body.classList.remove('bg-gray-950','text-gray-100');
+      }
+    }
+
+    // New post
+    document.querySelector('a[href="#new"]').addEventListener('click', (e)=>{ e.preventDefault(); el.newPost.showModal(); });
+    el.npSave.addEventListener('click', ()=>{
+      const title = el.npTitle.value.trim();
+      if(!title) return alert('Title required');
+      const body = el.npBody.value.trim();
+      const tags = el.npTags.value.split(',').map(s=>s.trim()).filter(Boolean);
+      const link = el.npLink.value.trim();
+      state.posts.unshift({ id: crypto.randomUUID(), title, body, tags, link, date: Date.now() });
+      localStorage.setItem('ipcb_posts', JSON.stringify(state.posts));
+      renderTags(); renderPosts(); el.newPost.close();
+      el.npTitle.value=''; el.npTags.value=''; el.npBody.value=''; el.npLink.value='';
+    });
+
+    // Search + filter
+    el.search?.addEventListener('input', renderPosts);
+    el.tagFilter?.addEventListener('change', renderPosts);
+
+    // Theme
+    el.themeBtn.addEventListener('click', ()=>{ state.theme = (state.theme==='dark'?'light':'dark'); localStorage.setItem('ipcb_theme', state.theme); applyTheme(); });
+
+    // RSS Import (basic, client-side)
+    el.rssBtn.addEventListener('click', ()=> el.rssModal.showModal());
+    el.importFeed.addEventListener('click', async ()=>{
+      const url = el.feedUrl.value.trim();
+      if(!url) return;
+      try{
+        const res = await fetch(url);
+        const text = await res.text();
+        // Try JSON feed first
+        try{
+          const jf = JSON.parse(text);
+          if(jf.items){
+            jf.items.slice(0,12).forEach(item=>{
+              state.posts.push({ id: crypto.randomUUID(), title:item.title||'Untitled', body:item.summary||item.content_text||'', tags:['Imported'], link:item.url||item.external_url||'', date: Date.parse(item.date_published||Date.now()) });
+            });
+          }
+        } catch(e){
+          // Fallback: naive RSS/Atom parse
+          const parser = new DOMParser();
+          const xml = parser.parseFromString(text, 'application/xml');
+          const items = xml.querySelectorAll('item, entry');
+          items.forEach((it, i)=>{
+            if(i>12) return;
+            const title = it.querySelector('title')?.textContent||'Untitled';
+            const link = it.querySelector('link')?.textContent || it.querySelector('link')?.getAttribute('href') || '';
+            const desc = it.querySelector('description, summary, content')?.textContent||'';
+            const date = Date.parse(it.querySelector('pubDate, updated, published')?.textContent||Date.now());
+            state.posts.push({ id: crypto.randomUUID(), title, body: desc, tags:['Imported'], link, date });
+          });
+        }
+        localStorage.setItem('ipcb_posts', JSON.stringify(state.posts));
+        renderTags(); renderPosts(); el.rssModal.close();
+      }catch(err){
+        alert('Import failed. This source may block cross‑origin requests. Consider a proxy/serverless function.');
+      }
+    });
+
+    // Init
+    document.getElementById('year').textContent = new Date().getFullYear();
+    renderTags(); renderPosts(); applyTheme();
+  </script>
+</body>
+</html>
